@@ -1,7 +1,6 @@
-<img width="1360" height="768" alt="editing_result_18549247fee211f1b232c6b120cbbe4b_1" src="https://github.com/user-attachments/assets/6a9f6abe-eeaa-45f0-93be-61e87e783bfd" />
 # SGrT — Solana growth token
 
-![SGrT](logo.jpg)
+<img width="1360" height="768" alt="editing_result_18549247fee211f1b232c6b120cbbe4b_1" src="https://github.com/user-attachments/assets/fca0c87e-57c3-4a3c-8493-f3e55668c100" />
 
 **SGrT (Solana growth token)** is a community token on the Solana blockchain with a fixed supply of **1,000,000,000 SGrT**. Mint and freeze authorities have been permanently revoked — no one can ever mint new tokens or freeze holders' funds.
 

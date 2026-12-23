@@ -1,7 +1,5 @@
 # SGrT — Solana growth token
 
-<img width="1360" height="768" alt="editing_result_18549247fee211f1b232c6b120cbbe4b_1" src="https://github.com/user-attachments/assets/417780e1-78e1-49e0-8d94-167072066c7b" />
-
 <p align="center">
   <img src="logo.png" alt=""https://github.com/user-attachments/assets/417780e1-78e1-49e0-8d94-167072066c7b"" width="200">
 </p>

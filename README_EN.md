@@ -1,4 +1,4 @@
-# SGrT — Super Green Token
+# SGrT — Solana growth token
 
 ![SGrT](editing_result_18549247fee211f1b232c6b120cbbe4b_1.jpg)
 

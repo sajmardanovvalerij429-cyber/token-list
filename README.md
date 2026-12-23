@@ -1,8 +1,5 @@
 # SGrT — токен роста Солана
-
-<p align="center">
-  <img src="https://github.com/sajmardanovvalerij429-cyber/token-list/blob/main/editing_result_18549247fee211f1b232c6b120cbbe4b_1.jpg" alt="SGrT" width="200">
-</p>
+<img width="1360" height="768" alt="editing_result_18549247fee211f1b232c6b120cbbe4b_1" src="https://github.com/user-attachments/assets/cbc60c4b-0a32-4e6b-89c3-73fef20b2ca0" />
 
 **SGrT** — децентрализованный токен стандарта SPL в сети Solana.
 

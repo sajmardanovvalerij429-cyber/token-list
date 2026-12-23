@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="logo.png" alt="SGrT" width="200">
-</p>
 # SGrT — Super Green Token
 
 ![SGrT](logo.jpg)

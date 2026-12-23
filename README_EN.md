@@ -1,5 +1,7 @@
 # SGrT — Super Green Token
-
+<p align="center">
+  <img src="logo.png" alt="SGrT" width="200">
+</p>
 ![SGrT](logo.jpg)
 
 **SGrT (Super Green Token)** is a community token on the Solana blockchain with a fixed supply of **1,000,000,000 SGrT**. Mint and freeze authorities have been permanently revoked — no one can ever mint new tokens or freeze holders' funds.
